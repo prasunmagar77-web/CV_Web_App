@@ -1,0 +1,6 @@
+{
+  "name": "Draftwell — Professional Resume & CV Builder",
+  "description": "Create ATS-ready resumes and CVs with real-time A4 live preview, modular section editing, and clean PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
